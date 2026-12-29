@@ -194,7 +194,7 @@ namespace Lab4.Controllers
             new Student()
             {
                 Id = 1,
-                Name = "Sakshi",
+                Name = "Kruti",
                 Subjects = new List<Subject>
                 {
                     new Subject { SubjectName = "DBMS-I", Marks = 98 },
@@ -205,7 +205,7 @@ namespace Lab4.Controllers
             new Student()
             {
                 Id = 2,
-                Name = "Lipsa",
+                Name = "Dharmishtha",
                 Subjects = new List<Subject>
                 {
                     new Subject { SubjectName = "Java", Marks = 98 },
@@ -216,7 +216,7 @@ namespace Lab4.Controllers
             new Student()
             {
                 Id = 3,
-                Name = "Daxa",
+                Name = "Vidhi",
                 Subjects = new List<Subject>
                 {
                     new Subject { SubjectName = "C", Marks = 98 },
