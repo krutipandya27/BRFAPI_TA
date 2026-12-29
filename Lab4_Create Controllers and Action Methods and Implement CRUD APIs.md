@@ -1,4 +1,4 @@
-# Lab 4 – Student and Subject Management Web API
+# Lab 4 – Create controller and Action method
 
 ## Aim
 
